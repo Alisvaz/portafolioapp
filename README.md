@@ -1,16 +1,29 @@
-# React + Vite
+# Portafolio · Alan Vargas
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Sitio personal publicado en **https://alisvaz.github.io/portafolioapp/**
 
-Currently, two official plugins are available:
+Hecho con React, Tailwind CSS y Vite. Se publica solo en GitHub Pages cada vez que se sube un cambio a `main` (ver `.github/workflows/publicar-sitio.yml`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Editar el contenido
 
-## React Compiler
+Cada sección tiene sus datos al inicio de su archivo, en `src/components/blocks/`:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Sección | Archivo |
+|---|---|
+| Sobre mí | `AboutMe.jsx` |
+| Habilidades | `Skills.jsx` |
+| Idiomas | `Languages.jsx` |
+| Experiencia | `Experience.jsx` |
+| Proyectos | `Projects.jsx` |
+| Educación | `Education.jsx` |
+| Certificaciones y cursos | `Certifications.jsx` |
+| Nombre y contacto | `src/components/Header.jsx` |
 
-## Expanding the Oxlint configuration
+La imagen que aparece al compartir el enlace está en `public/og.png`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Probar en tu computadora
+
+```bash
+npm install
+npm run dev
+```

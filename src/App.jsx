@@ -8,6 +8,7 @@ import Languages from './components/blocks/Languages'
 import Experience from './components/blocks/Experience'
 import Education from './components/blocks/Education'
 import Projects from './components/blocks/Projects'
+import Certifications from './components/blocks/Certifications'
 
 // ── Bloques del SIDEBAR ────────────────────────────────────
 const sidebarContent = (
@@ -19,11 +20,13 @@ const sidebarContent = (
 )
 
 // ── Bloques del CONTENT ────────────────────────────────────
+// Orden: lo que más interesa a un reclutador va primero
 const mainContent = (
   <>
     <Experience />
-    <Education />
     <Projects />
+    <Education />
+    <Certifications />
   </>
 )
 

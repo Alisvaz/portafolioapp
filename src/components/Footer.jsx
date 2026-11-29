@@ -20,7 +20,7 @@ export default function Footer() {
         </p>
 
         {/* Nota de stack */}
-        <p className="text-sm text-gray-500 flex items-center gap-1.5">
+        <p className="text-sm text-gray-400 flex items-center gap-1.5">
           Hecho con
           <span className="text-sky-500">React</span>
           +

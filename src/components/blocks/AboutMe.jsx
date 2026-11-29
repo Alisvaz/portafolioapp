@@ -6,20 +6,16 @@ import SectionBlock from '../layout/SectionBlock'
 export default function AboutMe() {
   return (
     <SectionBlock title="Sobre mí">
-      <p className="text-gray-400 text-sm leading-relaxed">
+      <p className="text-gray-300 text-[15px] leading-relaxed">
         Soy estudiante de{' '}
-        <span className="text-sky-400 font-medium">
-          Ingeniería de Software y Redes
-        </span>
-        , actualmente ejerzo como soporte técnico de{' '}
-        <span className="text-sky-400 font-medium">
-          servidores web hosting
-        </span>
-        .
+        <span className="text-sky-300 font-medium">Ingeniería de Software y Redes</span>{' '}
+        y trabajo como soporte técnico de{' '}
+        <span className="text-sky-300 font-medium">servidores web hosting</span>, donde
+        resuelvo problemas de DNS, correo, certificados SSL y servidores Linux.
       </p>
-      <p className="text-gray-400 text-sm leading-relaxed mt-3">
-        En mis ratos libres me gusta estar estudiando y aprendiendo
-        nuevas tecnologías.
+      <p className="text-gray-300 text-[15px] leading-relaxed mt-3">
+        Me interesan la nube, las redes y la seguridad. En mis ratos libres sigo
+        estudiando y creando proyectos para aprender nuevas tecnologías.
       </p>
     </SectionBlock>
   )
