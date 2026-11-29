@@ -14,7 +14,7 @@ export default function AboutMe() {
         resuelvo problemas de DNS, correo, certificados SSL y servidores Linux.
       </p>
       <p className="text-gray-300 text-[15px] leading-relaxed mt-3">
-        Me interesan la nube, las redes y la seguridad. En mis ratos libres sigo
+        Me interesan el cloud, las redes y la seguridad. En mis ratos libres sigo
         estudiando y creando proyectos para aprender nuevas tecnologías.
       </p>
     </SectionBlock>

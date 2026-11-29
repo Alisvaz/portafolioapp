@@ -33,14 +33,6 @@ const projects = [
     tags: ['HTML', 'CSS'],
     links: [{ label: 'Ver código', href: 'https://github.com/Alisvaz/ecommercePractice12' }],
   },
-  {
-    name: 'Este portafolio',
-    type: 'Sitio web',
-    description:
-      'Portafolio personal hecho con componentes reutilizables y publicado automáticamente en GitHub Pages.',
-    tags: ['React', 'Tailwind CSS', 'Vite', 'GitHub Pages'],
-    links: [{ label: 'Ver código', href: 'https://github.com/Alisvaz/portafolioapp' }],
-  },
 ]
 
 export default function Projects() {

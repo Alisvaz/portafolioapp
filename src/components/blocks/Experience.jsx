@@ -12,10 +12,12 @@ const jobs = [
       'Configuración y diagnóstico de registros DNS para dominios de clientes.',
       'Solución de problemas de correo electrónico: envío, recepción y entregabilidad.',
       'Activación e instalación de certificados SSL.',
+      'Diagnóstico y solución de sitios web que no cargan o no se visualizan.',
+      'Solución de fallos en sitios WordPress.',
       'Administración y revisión de servidores mediante terminal Linux.',
       'Soporte en paneles cPanel, WHM, DirectAdmin y Plesk.',
     ],
-    tags: ['DNS', 'SSL/TLS', 'Correo', 'Linux', 'Terminal', 'cPanel', 'WHM', 'DirectAdmin', 'Plesk'],
+    tags: ['DNS', 'SSL/TLS', 'Correo', 'WordPress', 'Linux', 'Terminal', 'cPanel', 'WHM', 'DirectAdmin', 'Plesk'],
   },
 ]
 

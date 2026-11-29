@@ -5,15 +5,15 @@
 import SectionBlock from '../layout/SectionBlock'
 
 const certs = [
-  { name: 'Microsoft Azure', area: 'Nube' },
-  { name: 'AWS Cloud', area: 'Nube' },
+  { name: 'Microsoft Azure', area: 'Cloud' },
+  { name: 'AWS Cloud', area: 'Cloud' },
   { name: 'Redes Cisco', area: 'Redes' },
   { name: 'Python', area: 'Programación' },
   { name: 'Seguridad técnica de IA', area: 'Seguridad' },
 ]
 
 const areaColor = {
-  Nube: 'text-sky-300 bg-sky-900/40 border-sky-800',
+  Cloud: 'text-sky-300 bg-sky-900/40 border-sky-800',
   Redes: 'text-emerald-300 bg-emerald-900/40 border-emerald-800',
   Programación: 'text-violet-300 bg-violet-900/40 border-violet-800',
   Seguridad: 'text-amber-300 bg-amber-900/40 border-amber-800',

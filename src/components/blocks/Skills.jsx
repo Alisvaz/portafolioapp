@@ -11,14 +11,15 @@ const skills = [
   { label: 'DNS',          category: 'Servidores' },
   { label: 'SSL/TLS',      category: 'Servidores' },
   { label: 'Correo',       category: 'Servidores' },
+  { label: 'WordPress',    category: 'Servidores' },
   { label: 'cPanel',       category: 'Servidores' },
   { label: 'WHM',          category: 'Servidores' },
   { label: 'DirectAdmin',  category: 'Servidores' },
   { label: 'Plesk',        category: 'Servidores' },
-  // Nube y redes
-  { label: 'Azure',        category: 'Nube y redes' },
-  { label: 'AWS',          category: 'Nube y redes' },
-  { label: 'Redes Cisco',  category: 'Nube y redes' },
+  // Cloud y redes
+  { label: 'Azure',        category: 'Cloud y redes' },
+  { label: 'AWS',          category: 'Cloud y redes' },
+  { label: 'Redes Cisco',  category: 'Cloud y redes' },
   // Desarrollo
   { label: 'Python',          category: 'Desarrollo' },
   { label: 'JavaScript',      category: 'Desarrollo' },
@@ -32,7 +33,7 @@ const skills = [
 
 const categoryColor = {
   Servidores:     'bg-sky-900/50 text-sky-200 border border-sky-700/60 hover:border-sky-400',
-  'Nube y redes': 'bg-emerald-900/50 text-emerald-200 border border-emerald-700/60 hover:border-emerald-400',
+  'Cloud y redes': 'bg-emerald-900/50 text-emerald-200 border border-emerald-700/60 hover:border-emerald-400',
   Desarrollo:     'bg-violet-900/50 text-violet-200 border border-violet-700/60 hover:border-violet-400',
   Otros:          'bg-amber-900/50 text-amber-200 border border-amber-700/60 hover:border-amber-400',
 }
